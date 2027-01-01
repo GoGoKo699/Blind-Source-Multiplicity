@@ -1,0 +1,16 @@
+# Counting sources behind a changing optical transformation
+
+> Two and three closely spaced incoherent sources of matched purity are indistinguishable when an unknown common mode transformation can change every two photons, while blocks of b ≥ 3 photons require order max(h⁻⁴, h⁻⁶/b) photons in total.
+
+The block boundaries are known and the receiver can obtain groups of up to b photons in a common frame. Here h is the spacing between neighboring members of the triple in Gaussian image units. The h⁻⁴ cost becomes attainable at block lengths of order h⁻². The result counts detected photons with unrestricted collective operations, including across blocks.
+
+## Reading routes
+- [Question and scope](https://github.com/GoGoKo699/Blind-Source-Multiplicity/blob/main/README.md)
+- [Definitions, assumptions and statement](https://github.com/GoGoKo699/Blind-Source-Multiplicity/blob/main/science/README.md)
+- [What a scrambled block reveals](https://github.com/GoGoKo699/Blind-Source-Multiplicity/blob/main/science/spectral-blocks.md)
+- [Worked example](https://github.com/GoGoKo699/Blind-Source-Multiplicity/blob/main/learning/tutorial.md)
+- [Thirty milestones and textbook sections](https://github.com/GoGoKo699/Blind-Source-Multiplicity/blob/main/learning/README.md)
+- [Comparisons and attribution](https://github.com/GoGoKo699/Blind-Source-Multiplicity/blob/main/references/README.md)
+- [Tests, expected output and limitations](https://github.com/GoGoKo699/Blind-Source-Multiplicity/blob/main/verification/README.md)
+
+Use the proof for quantitative claims. Keep the model restrictions with the conclusion.
